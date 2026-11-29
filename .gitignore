@@ -1,0 +1,39 @@
+# Agent / Claude setup and local state - never published
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# Environment and secrets (only .env.example is committed)
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+.htpasswd
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.kdbx
+*.token
+*.secret
+id_rsa*
+id_ed25519*
+
+# Runtime config with real values (only *.example is committed)
+/config/*
+!/config/*.example
+*.local.*
+docker-compose.override.yml
+
+# Data, dumps, build output
+/target/
+/data/
+/backups/
+*.dump
+*.rdb
+*.log
